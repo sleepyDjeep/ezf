@@ -94,8 +94,9 @@ example DigiCert or Sectigo). EZF is open source under the MIT License (see
 `LICENSE`), so open-source signing offers from certificate authorities (for
 example Certum Open Source Code Signing, if accepted) are also an option.
 `installer/sign.ps1` signs with SHA-256 and an RFC 3161 timestamp
-(`http://timestamp.digicert.com` by default; change it with `-TimestampUrl`). A PFX path wins over a thumbprint; an explicit `-Thumbprint`
-overrides a PFX that comes from the environment. The PFX password is passed to
+(`http://timestamp.digicert.com` by default; change it with `-TimestampUrl`).
+A PFX path wins over a thumbprint; an explicit `-Thumbprint` overrides a PFX
+that comes from the environment. The PFX password is passed to
 `signtool` with `/p`, so other processes can see it while `signtool` runs; a
 certificate in the CurrentUser store keeps the key in the store. With `-Sign`,
 the script signs `target\release\ezf.exe` first, then compiles the installer
