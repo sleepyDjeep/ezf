@@ -90,9 +90,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File installer\build-release.ps1 
 A signed build needs `signtool.exe` from the Windows SDK and an Authenticode
 code-signing certificate in the CurrentUser "My" certificate store or in a
 PFX file. Get the certificate from a public certificate authority (for
-example DigiCert or Sectigo). `installer/sign.ps1` signs with SHA-256 and an
-RFC 3161 timestamp (`http://timestamp.digicert.com` by default; change it with
-`-TimestampUrl`). A PFX path wins over a thumbprint; an explicit `-Thumbprint`
+example DigiCert or Sectigo). EZF is open source under the MIT License (see
+`LICENSE`), so open-source signing offers from certificate authorities (for
+example Certum Open Source Code Signing, if accepted) are also an option.
+`installer/sign.ps1` signs with SHA-256 and an RFC 3161 timestamp
+(`http://timestamp.digicert.com` by default; change it with `-TimestampUrl`). A PFX path wins over a thumbprint; an explicit `-Thumbprint`
 overrides a PFX that comes from the environment. The PFX password is passed to
 `signtool` with `/p`, so other processes can see it while `signtool` runs; a
 certificate in the CurrentUser store keeps the key in the store. With `-Sign`,
@@ -665,3 +667,7 @@ images, widgets, library sorting, and theme editor helpers).
 
 The manual test checklist is in
 `docs/superpowers/checklists/2026-12-24-ezf-manual-test-checklist.md`.
+
+## License
+
+EZF is open source under the MIT License. See `LICENSE`.

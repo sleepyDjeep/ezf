@@ -5,6 +5,7 @@ members = ["crates/ezf-core", "crates/ezf"]
 [workspace.package]
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 
 [workspace.dependencies]
 eframe = "0.38.1"
