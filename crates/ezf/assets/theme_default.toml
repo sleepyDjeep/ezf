@@ -1,0 +1,126 @@
+# EZF "Ember Blade" built-in default theme.
+# Warm umber, dark bronze, ivory text, amber accent, pale gold focus, and a
+# teal "live" signal color. Copy this file into %APPDATA%/EZF/themes/ under a
+# new name to make your own. Colors are #RRGGBB (or #RRGGBBAA). Sizes are
+# logical pixels.
+
+name = "Ember Blade"
+
+[colors]
+app_background = "#120B07"
+panel = "#1E140D"
+text = "#FFF2DC"
+muted_text = "#B59675"
+accent = "#FFB021"
+focus_ring = "#FFD98A"
+selection_fill = "#3A2210"
+# "Live" signal: playing now, progress, and video badges.
+live = "#2FBFB3"
+
+[fonts]
+# "proportional", "monospace", or a built-in font id such as "rajdhani",
+# "orbitron", "press-start-2p", or "vt323". The theme editor lists them all.
+family = "proportional"
+heading_size = 38.0
+title_size = 22.0
+body_size = 16.0
+small_size = 12.0
+
+[layout]
+corner_radius = 8.0
+tile_width = 196.0
+tile_height = 264.0
+list_row_height = 78.0
+carousel_cover_size = 360.0
+focus_scale = 1.06
+# Slant of the lit blade plates on the right edge, in pixels (0 to 40).
+blade_slant = 16.0
+
+[background]
+# Empty = plain theme background. A path to an image file is used otherwise.
+image = ""
+dim = 0.72
+# Strength of the warm accent wash at the top of the screen (0.0 to 1.0).
+wash = 0.18
+
+[media]
+# GIF / MP4 loops shown as art on the focused game, cover, and gallery.
+animate_cover = true
+# GIF / MP4 backgrounds.
+background_loop = true
+# Little gameplay preview window on the details screen.
+preview_window = true
+# Width of the preview window in logical pixels (160 to 520).
+preview_width = 260.0
+
+[blade_tints]
+# Soft accent tint for each blade (view). Leave a view out to use colors.accent.
+all = "#FFB021"
+favorites = "#FF6B7A"
+recent = "#FFD166"
+playing = "#35C4A8"
+backlog = "#7FA8FF"
+steam = "#6FB6FF"
+epic = "#E48BFF"
+gog = "#B08CFF"
+loose = "#8FD16A"
+hidden = "#9AA3B2"
+
+[blade_motifs]
+# Soft background motif for each blade, drawn in that blade's tint:
+# "glow", "bands", "dots", "rings", or "none". Leave a view out for no motif.
+all = "glow"
+favorites = "rings"
+recent = "bands"
+playing = "dots"
+backlog = "bands"
+steam = "dots"
+epic = "rings"
+gog = "bands"
+loose = "glow"
+hidden = "dots"
+
+[motion]
+# Master switch for slide, streak, crossfade, drift, bloom, sheen, sparkle,
+# focus glide, boot splash, and screen transitions. The slide, the screen
+# push, focus glide, and the launch wipe share one 360-style curve: short
+# wind-up, fast middle, soft settle.
+enabled = true
+# Boot splash time at startup, in milliseconds (0 to 6000; 0 = no splash).
+boot_ms = 1500.0
+# Blade slide on a view change, in milliseconds (0 to 1500; 0 = no slide).
+slide_ms = 180.0
+# Light streak sweep after a view change, in milliseconds (0 to 1500; 0 = off).
+streak_ms = 380.0
+# Hero art crossfade on a focus change, in milliseconds (0 to 3000; 0 = cut).
+hero_fade_ms = 280.0
+# Slow hero art zoom and pan, a fraction of the screen (0 to 0.1; 0 = off).
+hero_drift = 0.03
+# Focus bloom pulse period, in milliseconds (0 to 10000; 0 = off).
+bloom_ms = 1600.0
+# Slow sheen sweep period over blades and the hero band (0 to 30000; 0 = off).
+sheen_ms = 6500.0
+# Ambient background sparkle period, in milliseconds (0 to 30000; 0 = off).
+sparkle_ms = 9000.0
+# Time for the lit focus plate to glide between focused items, in milliseconds
+# (0 to 1000; 0 = instant).
+focus_ms = 140.0
+# Slow drift period of the blade background motif, in milliseconds (0 to 60000; 0 = still).
+motif_ms = 12000.0
+
+[sound]
+# Master switch for the short UI sounds. Changes show at once in the theme editor.
+enabled = true
+# Playback volume, 0.0 to 1.0.
+volume = 0.6
+# Per-event switches.
+whoosh = true
+tick = true
+accept = true
+back = true
+# Chime with the boot splash (or when the library first shows without one).
+startup = true
+# Launch sound with a longer soft tail.
+launch = true
+# Short low tone for errors and failed launches.
+error = true

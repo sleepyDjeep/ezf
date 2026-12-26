@@ -1,0 +1,21 @@
+{
+	"gameId": 9,
+	"name": "Retro Game",
+	"version": "1.0",
+	"playTasks": [
+		{
+			"id": "1",
+			"name": "Documentation",
+			"type": "URLTask",
+			"link": "https://example.invalid"
+		},
+		{
+			"id": "2",
+			"name": "Retro Game",
+			"type": "FileTask",
+			"isPrimary": true,
+			"path": "retro.exe",
+			"arguments": "--windowed"
+		}
+	]
+}

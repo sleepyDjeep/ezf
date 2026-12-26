@@ -1,0 +1,13 @@
+{
+	"FormatVersion": 0,
+	"bIsIncompleteInstall": false,
+	"AppName": "Control",
+	"AppVersionString": "1.0",
+	"DisplayName": "Control",
+	"InstallLocation": "D:\\Games\\Epic\\Control",
+	"InstallSize": 42000000000,
+	"LaunchExecutable": "Control.exe",
+	"CatalogNamespace": "calluna",
+	"CatalogItemId": "55453e4f9c4545099c5c6e0f3b4e5c6d",
+	"MainGameAppName": "Control"
+}

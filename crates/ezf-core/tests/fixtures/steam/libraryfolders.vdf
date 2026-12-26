@@ -1,0 +1,17 @@
+"libraryfolders"
+{
+	"0"
+	{
+		"path"		"{{LIB0}}"
+		"label"		""
+		"contentid"		"1"
+		"totalsize"		"0"
+	}
+	"1"
+	{
+		"path"		"{{LIB1}}"
+		"label"		""
+		"contentid"		"2"
+		"totalsize"		"0"
+	}
+}

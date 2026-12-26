@@ -1,0 +1,23 @@
+{
+	"gameId": "1207658924",
+	"name": "The Witcher 3: Wild Hunt",
+	"rootGameId": "1207658924",
+	"version": "1.0",
+	"playTasks": [
+		{
+			"id": "1",
+			"name": "The Witcher 3: Wild Hunt",
+			"type": "FileTask",
+			"isPrimary": true,
+			"path": "bin\\x64\\witcher3.exe",
+			"workingDir": "bin\\x64\\",
+			"arguments": ""
+		},
+		{
+			"id": "2",
+			"name": "Documentation",
+			"type": "URLTask",
+			"link": "https://example.invalid"
+		}
+	]
+}

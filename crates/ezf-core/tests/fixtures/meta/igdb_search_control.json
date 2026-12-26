@@ -1,0 +1,22 @@
+[
+  {
+    "id": 999,
+    "name": "Control 2",
+    "summary": "A sequel.",
+    "genres": [{ "name": "Shooter" }],
+    "first_release_date": 1700000000,
+    "rating_count": 10
+  },
+  {
+    "id": 1030,
+    "name": "Control",
+    "summary": "A game about a building.",
+    "genres": [{ "name": "Shooter" }, { "name": "Adventure" }],
+    "publishers": [{ "name": "505 Games" }],
+    "developers": [{ "name": "Remedy Entertainment" }],
+    "first_release_date": 1566864000,
+    "cover": { "url": "//images.igdb.com/igdb/image/upload/t_thumb/co_control.jpg" },
+    "artworks": [{ "url": "//images.igdb.com/igdb/image/upload/t_thumb/ar_control.jpg" }],
+    "rating_count": 4500
+  }
+]

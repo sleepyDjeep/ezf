@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3A2312"/>
+      <stop offset="1" stop-color="#120B07"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD98A"/>
+      <stop offset="1" stop-color="#F08A10"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#FF9A1E"/>
+    </linearGradient>
+  </defs>
+  <rect x="48" y="48" width="416" height="416" rx="112" fill="url(#bg)" stroke="url(#ring)" stroke-width="20"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#FFD98A" stroke-width="16" opacity="0.85"/>
+  <path d="M170 172 L286 256 L170 340" fill="none" stroke="#FFF2DC" stroke-width="34" stroke-linejoin="round" stroke-linecap="round" opacity="0.94"/>
+  <path d="M226 190 L340 256 L226 322 Z" fill="url(#amber)"/>
+  <circle cx="404" cy="108" r="24" fill="#2FBFB3"/>
+</svg>

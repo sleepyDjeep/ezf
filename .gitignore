@@ -1,0 +1,16 @@
+# Rust build output
+/target/
+
+# Release output: the installer and its checksum go on GitHub Releases
+/dist/
+
+# Local Freebuff Desktop files (see .freebuff/.gitignore)
+/.freebuff/
+/.cloud-attachments/
+
+# Signing secrets: never commit certificates or keys
+*.pfx
+*.p12
+*.snk
+*.pvk
+*.key

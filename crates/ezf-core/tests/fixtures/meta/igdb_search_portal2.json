@@ -1,0 +1,14 @@
+[
+  {
+    "id": 75,
+    "name": "Portal 2",
+    "summary": "Portal 2 is a first-person puzzle game.",
+    "genres": [{ "name": "Puzzle" }, { "name": "Platform" }],
+    "publishers": [{ "name": "Valve Corporation" }],
+    "developers": [{ "name": "Valve Corporation" }],
+    "first_release_date": 1303171200,
+    "cover": { "url": "//images.igdb.com/igdb/image/upload/t_thumb/co_portal2.jpg" },
+    "artworks": [{ "url": "//images.igdb.com/igdb/image/upload/t_thumb/ar_portal2.jpg" }],
+    "rating_count": 12345
+  }
+]

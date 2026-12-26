@@ -1,0 +1,4 @@
+# Link the C runtime into the exe so a clean Windows PC needs no Visual C++
+# Redistributable.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
